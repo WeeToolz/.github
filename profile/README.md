@@ -1,4 +1,3 @@
-# Owii
 
 We’re building a Rust toolchain and practical developer tools for Nintendo Wii
 homebrew. The goal is to make Rust a first-class systems programming language
